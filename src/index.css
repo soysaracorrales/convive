@@ -1,0 +1,71 @@
+/* index.css: Archivo de estilos globales de la aplicación web, donde se importan las fuentes y se definen las variables CSS para los colores y fuentes */
+@import "tailwindcss";
+
+/* Defino las variables CSS para los colores y fuentes */
+@theme {
+  --fondo-principal: #FAF8F4;
+  --fondo-secundario: #F0EDE6;
+
+  --texto-base: #2D2A26;
+  --texto-inverso: #FAF8F4;
+  --texto-secundario: #6B6760;
+  --texto-terciario: #9C9891;
+  --texto-sutil: #B5B1AA;
+  --borde-base: #E3DFD9;
+  --fondo-terciario: #FFFFFF;
+
+  --marca-principal: #C45C3A;
+
+  --font-gelica: "Gelica", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+/* Importo las fuentes personalizadas desde /src/recursos/fuentes/ */
+@font-face {
+  font-family: "Gelica";
+  src: url("./recursos/fuentes/Gelica-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gelica";
+  src: url("./recursos/fuentes/Gelica-Extra-Light.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./recursos/fuentes/Montserrat-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./recursos/fuentes/Montserrat-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./recursos/fuentes/Montserrat-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./recursos/fuentes/Montserrat-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Estilos base globales */
+body {
+  margin: 0;
+  font-family: var(--font-montserrat);
+  background-color: var(--fondo-principal);
+}
